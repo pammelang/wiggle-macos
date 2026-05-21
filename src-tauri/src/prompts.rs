@@ -1,0 +1,17 @@
+pub static POOL: &[&str] = &[
+    "refactor this function for clarity",
+    "explain the bug in the auth middleware",
+    "add unit tests for the parser",
+    "optimize the database query",
+    "review the diff for security issues",
+    "summarize the recent commits",
+    "generate boilerplate for a new module",
+    "convert this callback to async/await",
+    "trace the failing request",
+    "write a regex for email validation",
+    "find dead code in this module",
+    "draft release notes for this branch",
+    "scaffold a typescript client",
+    "lint the python project",
+    "profile the slow endpoint",
+];
