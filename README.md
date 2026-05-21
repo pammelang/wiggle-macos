@@ -11,6 +11,10 @@ Lightweight macOS menu-bar app that simulates dev activity in Terminal.app. Ever
 
 Tray title indicator: `●` running, `⏸` paused, blank when stopped.
 
+## Download
+
+Prebuilt macOS app: [releases/Wiggle-macos.zip](releases/Wiggle-macos.zip) — unzip and drag `Wiggle.app` to `/Applications`.
+
 ## Prerequisites
 
 1. Install Rust:
